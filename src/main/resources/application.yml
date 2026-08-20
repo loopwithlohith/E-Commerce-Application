@@ -18,7 +18,7 @@ spring:
   application:
     name: ecom-application
   datasource:
-    url: jdbc:postgresql://localhost:5432/lohith
+    url: jdbc:postgresql://localhost:5432/ecomdb
     username: lohith
     password: lohith
   jpa:
