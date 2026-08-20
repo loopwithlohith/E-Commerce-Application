@@ -3,6 +3,7 @@
 A RESTful E-Commerce backend built with Java 25 and Spring Boot, featuring product, user, cart, and order management. Uses Spring Data JPA, Hibernate, DTOs, H2 Database and PostgreSQL, Lombok, Maven, and Spring Boot Actuator with a layered architecture.
 
 
+
 # Docker + PostgreSQL Version
 
 > **Note:** This branch (`docker-postgres`) uses **PostgreSQL with Docker and pgAdmin** instead of the H2 database configuration described above.
